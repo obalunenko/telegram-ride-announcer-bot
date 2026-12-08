@@ -14,7 +14,7 @@ ARG TARGETARCH
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -o /app/rideannouncer ./cmd/rideannouncer
 
 
-FROM alpine:3.24 AS final
+FROM alpine:3.25 AS final
 
 ARG APK_CA_CERTIFICATES_VERSION=~20261020
 
